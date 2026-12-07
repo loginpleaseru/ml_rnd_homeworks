@@ -6,8 +6,8 @@
   "pandas": "3.1.1",
   "sklearn": "1.9.1",
   "device": "cpu",
-  "model": "full_h1_h2",
-  "checkpoint_sha256": "4d27865e2cbaca3c7eda1bf7d61134fdacbbac8454aad419e9015a8f91ed0f57",
-  "manifest_sha256": "6f69b347bb00e66b2a7a20f28961994feaea68eec3c6ce1e8449373f38e52ec2",
+  "model": "ablation_h1",
+  "checkpoint_sha256": "750aa38525ab8c82dcd0fdb37d3b8b16f5f1290888bd03b8bc9f88b25b85d68c",
+  "manifest_sha256": "c724be3801eb739d8c79d5162e47f5c4d111e9ca7cd0aaf9c5e5dd1f4d92b530",
   "seed": 18
 }

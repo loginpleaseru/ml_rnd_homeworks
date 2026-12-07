@@ -1,14 +1,14 @@
 {
   "seed": 18,
   "device": "cpu",
-  "batch": 64,
+  "batch": 32,
   "num_threads": 2,
-  "size": 128,
-  "model_name": "full_h1_h2",
-  "checkpoint": "../hw_2/checkpoints/full_h1_h2.pt",
+  "size": 256,
+  "model_name": "ablation_h1",
+  "checkpoint": "../hw_2/checkpoints/h134/ablation_h1.pt",
   "image_dir": "../hw_1/data/cassava_train",
   "manifest": "./data/subset_and_split.csv",
-  "manifest_sha256": "6f69b347bb00e66b2a7a20f28961994feaea68eec3c6ce1e8449373f38e52ec2",
+  "manifest_sha256": "c724be3801eb739d8c79d5162e47f5c4d111e9ca7cd0aaf9c5e5dd1f4d92b530",
   "mean": [
     0.485,
     0.456,
@@ -27,5 +27,6 @@
     0.03,
     0.06
   ],
-  "bootstrap_repeats": 500
+  "bootstrap_repeats": 500,
+  "checkpoint_sha256": "750aa38525ab8c82dcd0fdb37d3b8b16f5f1290888bd03b8bc9f88b25b85d68c"
 }

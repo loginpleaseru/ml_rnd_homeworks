@@ -4,4 +4,6 @@ __pycache__/
 .DS_Store
 data/cassava_train
 checkpoints/*.pt
+checkpoints/**/*.pt
 runs/
+!checkpoints/h134/ablation_h1.pt

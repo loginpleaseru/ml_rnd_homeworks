@@ -1,16 +1,48 @@
 {
   "seed": 18,
-  "size": 128,
+  "base_size": 128,
+  "high_size": 256,
   "batch": 128,
-  "epochs": 40,
+  "epochs": 12,
+  "experiments": [
+    {
+      "name": "full_h1_h3_h4",
+      "h1": true,
+      "h3": true,
+      "h4": true,
+      "size": 256
+    },
+    {
+      "name": "ablation_h1",
+      "h1": false,
+      "h3": true,
+      "h4": true,
+      "size": 256
+    },
+    {
+      "name": "ablation_h3",
+      "h1": true,
+      "h3": false,
+      "h4": true,
+      "size": 256
+    },
+    {
+      "name": "ablation_h4",
+      "h1": true,
+      "h3": true,
+      "h4": false,
+      "size": 128
+    }
+  ],
   "lr": 0.001,
   "weight_decay": 0.01,
   "freeze_ratio": 0.7,
   "val_size": 0.2,
-  "subset_size": 4000,
+  "subset_size": 5000,
   "num_workers": 0,
-  "train_size": 3200,
-  "validation_size": 800,
+  "train_size": 4000,
+  "validation_size": 1000,
+  "available_augmented_copies": 4000,
   "mean": [
     0.485,
     0.456,
@@ -22,9 +54,13 @@
     0.225
   ],
   "device": "cuda",
-  "augmentation": "RandomHorizontalFlip(0.5) + ColorJitter(0.2, 0.2, 0.2, 0.05)",
+  "augmentation": "one fixed PNG per train original: Resize(256), RandomHorizontalFlip(0.5), ColorJitter(0.4,0.15,0.1,0.01)",
+  "augmentation_seed": 18,
+  "class_weight_formula": "N_train / (K * class_count), original train only",
+  "gt_path": "/kaggle/input/datasets/loginplease/gt-train/train.csv",
+  "train_path": "/kaggle/input/datasets/loginplease/cassava-train/cassava_train",
   "training_seed": 18,
-  "manifest_sha256": "6f69b347bb00e66b2a7a20f28961994feaea68eec3c6ce1e8449373f38e52ec2",
+  "manifest_sha256": "c724be3801eb739d8c79d5162e47f5c4d111e9ca7cd0aaf9c5e5dd1f4d92b530",
   "torch": "2.11.0+cu130",
   "torchvision": "0.26.0+cu130",
   "numpy": "2.1.3",
@@ -34,5 +70,16 @@
   "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
   "cuda_version": "13.0",
   "gpu": "Tesla T4",
-  "deterministic_warn_only": true
+  "deterministic_warn_only": true,
+  "name": "ablation_h1",
+  "h1": false,
+  "h3": true,
+  "h4": true,
+  "size": 256,
+  "augment": true,
+  "effective_train_size": 8000,
+  "class_weights": false,
+  "class_weight_values": null,
+  "augmentation_active": true,
+  "augmented_copies": 4000
 }

@@ -1,10 +1,15 @@
 {
+  "model": "ablation_h1",
   "notebook_cells": 20,
   "executed_code_cells": 9,
   "execution_errors": 0,
   "prediction_conditions": 5,
-  "validation_objects_per_condition": 800,
+  "validation_objects_per_condition": 1000,
   "metrics_recomputed": true,
+  "split_matches_checkpoint": true,
+  "macro_and_class_f1_match_hw2": true,
+  "slice_thresholds_from_train": true,
+  "slice_metrics_recomputed": true,
   "figure_files": 5,
   "error_examples": 5
 }
